@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ujicoba yaaa</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="wrapper">
+        <div class="logo"><a href="">ujicoba</a></div>
+        <div class="menu">
+          <ul>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#Courses">Corces</a></li>
+            <li><a href="#Tutors">Tutors</a></li>
+            <li><a href="#Partners">Partners</a></li>
+            <li><a href="#Contact">Contact</a></li>
+            <li><a href="" class="tbl-biru">Sing Up</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="wrapper">
+      <section id="Home">
+        <img
+          src="https://img.freepik.com/free-vector/programming-concept-illustration_114360-1351.jpg?size=626&ext=jpg&uid=R40347784&ga=GA1.1.1840107035.1678078873&semt=sph"
+        />
+        <div class="kolom">
+          <p class="deskripsi">Ujicoba anjjay</p>
+          <h2>tetap mumet tetap cuan wkwkwkw</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Non,
+            molestiae ea est, reiciendis voluptatem, accusantium quis deleniti
+            delectus qui optio et saepe quia in error iste. Corrupti cum
+            voluptatem dignissimos.
+          </p>
+          <p>
+            <a href="" class="tbl-pink">Pelajari Lebih Lanjut</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- courses -->
+      <section id="Courses">
+        <div class="kolom">
+          <p class="deskripsi">Anda Akan Membutuhkan Ini</p>
+          <h2>Kursus Online</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore
+            consequuntur, commodi incidunt voluptatem nemo rerum quisquam
+            facilis omnis officia sapiente accusantium neque reiciendis possimus
+            nisi? Esse vitae libero atque numquam.
+          </p>
+          <p><a href="" class="tbl-biru">Pelajari Lebih Lanjut</a></p>
+        </div>
+        <img
+          src="https://img.freepik.com/free-vector/online-certification-illustration_23-2148575636.jpg?size=626&ext=jpg&uid=R40347784&ga=GA1.1.1840107035.1678078873&semt=ais"
+        />
+      </section>
+      <section id="Tutors">
+        <div class="tengah">
+          <div class="kolom">
+            <p class="deskripsi">tutors ee cahh</p>
+            <h2>tutors</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti
+              tenetur quasi obcaecati aliquid suscipit perspiciatis rem quaerat,
+              officia quos accusantium!
+            </p>
+          </div>
+          <div class="tutor-list">
+            <div class="kartu-tutor">
+              <img src="D:\web\ddr\asset\a.png" />
+              <p>MBK Syakira</p>
+            </div>
+            <div class="kartu-tutor">
+              <img src="D:\web\ddr\asset\a.png" />
+              <p>MBK Syakira</p>
+            </div>
+
+            <div class="kartu-tutor">
+              <img src="D:\web\ddr\asset\a.png" />
+              <p>MBK Syakira</p>
+            </div>
+            <div class="kartu-tutor">
+              <img src="D:\web\ddr\asset\a.png" />
+              <p>MBK Syakira</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- partners -->
+      <section id="Partners">
+        <div class="tengah">
+          <div class="kolom">
+            <p class="deskripsi">partner nya booy</p>
+            <h2>partner</h2>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolorem
+              sed quos molestias tempora rerum quasi suscipit sunt adipisci quod
+              temporibus?
+            </p>
+          </div>
+          <div class="partner-list">
+            <div class="kartu-partner">
+              <img
+                src="https://i0.wp.com/stimsukmamedan.ac.id/wp-content/uploads/2023/09/unnamed-1.png?fit=512%2C512&ssl=1"
+              />
+            </div>
+            <div class="kartu-partner">
+              <img
+                src="https://avatars.mds.yandex.net/get-bunker/56833/a70c67ef7d2157a1b91d3586bca7714464e2d701/orig"
+              />
+            </div>
+            <div class="kartu-partner">
+              <img
+                src="https://pastelink.net/assets/images/pastelink-logo-square.png"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div id="Contact">
+      <div class="wrapper">
+        <div class="footer">
+          <div class="footer-section">
+            <h3>UJI COBA</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Reprehenderit officia sequi illum ipsum molestias repudiandae,
+              commodi atque veniam magnam rem?
+            </p>
+          </div>
+          <div class="footer-section">
+            <h3>UJI COBA</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Reprehenderit officia sequi illum ipsum molestias repudiandae,
+              commodi atque veniam magnam rem?
+            </p>
+          </div>
+          <div class="footer-section">
+            <h3>UJI COBA</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Reprehenderit officia sequi illum ipsum molestias repudiandae,
+              commodi atque veniam magnam rem?
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="copyright">
+      <div class="wrappen">&copy;2023. <b>azis.</b> All Rights Reserved</div>
+    </div>
+  </body>
+</html>
+
+* {
+  text-decoration: none;
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  margin: 0px;
+  padding: 0px;
+  font-family: "poppins", sans-serif;
+}
+
+.wrapper {
+  width: 1100px;
+  margin: auto;
+  position: relative;
+}
+
+.logo {
+  font-size: 35px;
+  font-weight: 800;
+  float: left;
+  font-family: poppins;
+  color: #364f6b;
+}
+
+.menu {
+  float: right;
+}
+
+nav {
+  width: 100%;
+  margin: auto;
+  display: flex;
+  line-height: 60px;
+  position: sticky;
+  position: -webkit-sticky;
+  top: 0;
+  background-color: #fff;
+  z-index: 1;
+  border: 1px solid #364f6b;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+nav ul li {
+  float: left;
+}
+
+nav ul li a {
+  color: black;
+  font-weight: bold;
+  text-align: center;
+  padding: 0px 16px 0px 16px;
+  text-decoration: none;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+section {
+  margin: auto;
+  display: flex;
+  margin-bottom: 50px;
+}
+.kolom {
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.kolom .deskripsi {
+  font-size: 20px;
+  font-weight: bold;
+  font-family: poppins;
+  color: #364f6b;
+}
+h2 {
+  font-family: poppins;
+  font-weight: 800;
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: #364f6b;
+  width: 100%;
+  line-height: 50px;
+}
+
+a.tbl-biru {
+  background: #3f72af;
+  border-radius: 15px;
+  margin-top: 15px;
+  padding: 10px 15px 10px 15px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+a.tbl-biru:hover {
+  background: purple;
+  text-decoration: none;
+}
+
+a.tbl-pink {
+  background: #3f72af;
+  border-radius: 15px;
+  margin-top: 15px;
+  padding: 10px 15px 10px 15px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+a.tbl-pink:hover {
+  background: purple;
+  text-decoration: none;
+}
+p {
+  margin: 10px 0px 10px 0px;
+  padding: 10px 0px 10px 0px;
+}
+
+.tengah {
+  text-align: center;
+  width: 100%;
+}
+
+.tutor-list {
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+}
+.kartu-tutor {
+  width: 20%;
+  margin: 0 auto;
+}
+.kartu-tutor img {
+  width: 80%;
+  border-radius: 50%;
+  font-family: poppins;
+  font-weight: 800;
+  font-size: 25px;
+  text-align: center;
+  color: #364f6b;
+}
+
+.partner-list {
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.kartu-partner {
+  width: 20%;
+  margin: 0 auto;
+}
+.kartu-partner img {
+  width: 150px;
+  border-radius: 50%;
+}
+
+#Contact {
+  background: #dedede;
+  padding: 50px 0px 50px 0px;
+}
+.footer {
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 auto;
+}
+.footer-section {
+  width: 20%;
+  margin: 0 auto;
+}
+
+h3 {
+  font-family: poppins;
+  font-weight: 800;
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #364f6b;
+  width: 100%;
+  line-height: 50%;
+}
+#copyright {
+  text-align: center;
+  width: 100%;
+  padding: 50px 0px 50px 0px;
+  margin-top: 50px;
+}
+@media screen and (max-width: 991.98px) {
+  .wrapper {
+    width: 85%;
+  }
+  .logo {
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+  nav .menu {
+    width: 100%;
+    margin: 0;
+  }
+  nav .menu ul li {
+    text-align: center;
+    margin: auto;
+    line-height: 60px;
+  }
+  nav .menu ul li {
+    display: inline-block;
+    float: none;
+  }
+  section {
+    display: block;
+  }
+  section img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .kartu-tutor {
+    width: 50%;
+  }
+  .kartu-tutor {
+    width: 50%;
+  }
+  .footer-section h3 {
+    text-align: center;
+    margin: auto;
+    line-height: 27px;
+  }
+}
